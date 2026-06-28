@@ -1,0 +1,18 @@
+[project]
+name = "crewai-flight-agent"
+version = "0.1.0"
+description = "A CrewAI multi-agent app that finds and recommends the best-value flight via SearchApi's google_flights engine."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=1.15.1",
+    "python-dotenv>=1.2.2",
+    "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
